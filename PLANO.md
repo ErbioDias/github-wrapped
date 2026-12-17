@@ -72,7 +72,6 @@ Plano de implementação com uma etapa por recurso do Next.js. Ao fim de cada et
 - `GET /api/wrapped/[usuario]` e `POST /api/wrapped/[usuario]/view` (via `increment_views`).
 - Commit: `feat: api routes`
 
-**O que aprendi:** _______________________________________________
 
 ## Etapa 11 — Deploy e entrega
 - Subir para o GitHub, importar na Vercel, cadastrar as variáveis, testar online.
